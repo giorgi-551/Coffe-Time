@@ -1,0 +1,70 @@
+.account-wrapper {
+  min-height: calc(100vh - 150px);
+  padding: 60px 16px;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.account-wrapper h1 {
+  font-size: 38px;
+  margin-bottom: 24px;
+}
+
+.orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.order-card {
+  display: flex;
+  justify-content: space-between;
+  padding: 18px 20px;
+  background: white;
+  border-radius: 14px;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: 0 10px 30px rgba(0,0,0,.06);
+}
+
+.order-date {
+  font-size: 12px;
+  color: #777;
+}
+
+.order-info {
+  text-align: right;
+}
+
+.status {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.status.waiting,
+.status.waiting-for-payment {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.status.completed {
+  background: #e6f4ea;
+  color: #1e7e34;
+}
+
+.order-detail-box {
+  background: white;
+  padding: 28px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0,0,0,.08);
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  font-size: 14px;
+}
